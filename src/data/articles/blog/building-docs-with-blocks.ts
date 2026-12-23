@@ -5,7 +5,7 @@ export const buildingDocsWithBlocksArticle = {
   title: '敬請期待',
   slug: 'building-docs-with-blocks',
   category_id: 'blog',
-  is_published: true,
+  is_published: false,
   display_order: 2,
   sidebar_title: null as string | null,
   icon: 'hugeicons:building-01' as string | null,

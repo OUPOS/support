@@ -36,7 +36,7 @@ export const helpCenterConfig = {
   // SEO
   meta_title: '技術支援中心｜OUPOS',
   meta_description:
-    'OUPOS官方技術支援中心。',
+    'OUPOS 官方技術支援中心：iPad 餐飲 POS 的安裝、快速開始、菜單與庫存管理、帳號刪除，以及隱私權政策與服務條款。',
   og_image_url: '/og-image.png' as string | null,
   // Production URL used for canonical links, sitemap and robots.txt.
   // Set this to your real domain (e.g. 'https://support.oupos.app') so that

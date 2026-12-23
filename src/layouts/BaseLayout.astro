@@ -322,7 +322,7 @@ const robotsContent = noindex
         "@type": "WebSite",
         "name": siteName,
         "url": `${baseUrl}/`,
-        ...(metaDescription && { "description": metaDescription }),
+        ...((config.meta_description || metaDescription) && { "description": config.meta_description || metaDescription }),
         "inLanguage": schemaLang,
         "publisher": { "@type": "Organization", "name": siteName }
       })} />

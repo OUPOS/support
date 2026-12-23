@@ -52,6 +52,7 @@ const categoryName = category.name;
   config={config}
   projectId={projectId}
   folders={folders}
+  noindex={categoryArticles.length === 0}
 >
   <CategoryPageWrapper
     client:only="react"
@@ -63,5 +64,19 @@ const categoryName = category.name;
     allArticles={articles}
     projectId={projectId}
     folders={folders}
-  />
+  >
+    {/* Shown until React loads, so crawlers and no-JS readers get real content and links */}
+    <div slot="fallback" class="mx-auto max-w-3xl px-6 py-12">
+      <h1 class="text-3xl font-semibold">{categoryName}</h1>
+      {category.description && <p class="mt-3 opacity-80">{category.description}</p>}
+      <ul class="mt-8 space-y-4">
+        {categoryArticles.map((a: any) => (
+          <li>
+            <a href={`/article/${a.slug}`} class="font-medium underline-offset-4 hover:underline">{a.title}</a>
+            {a.excerpt && <p class="mt-1 text-sm opacity-70">{a.excerpt}</p>}
+          </li>
+        ))}
+      </ul>
+    </div>
+  </CategoryPageWrapper>
 </BaseLayout>
