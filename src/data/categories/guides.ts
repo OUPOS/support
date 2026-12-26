@@ -1,7 +1,7 @@
 export const guidesCategory = {
   id: 'guides',
   name: '教學指南',
-  description: 'OUPOS 操作教學與指南：菜單與庫存管理、帳號設定與刪除等常見操作步驟。',
+  description: '線上點餐與會員、菜單與售完管理，以及刪除帳號的操作步驟。',
   icon: 'hugeicons:book-open-01',
   display_order: 3,
   folder_id: 'docs' as string | null,

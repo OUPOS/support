@@ -30,13 +30,13 @@ export const helpCenterConfig = {
     { label: '官方網站', url: 'https://oupos.app' },
   ],
   show_primary_button: true,
-  primary_button_label: '免費下載',
+  primary_button_label: '取得免費版',
   primary_button_url: '/article/installation',
 
   // SEO
   meta_title: '技術支援中心｜OUPOS',
   meta_description:
-    'OUPOS 官方技術支援中心：iPad 餐飲 POS 的安裝、快速開始、菜單與庫存管理、帳號刪除，以及隱私權政策與服務條款。',
+    'OUPOS 官方技術支援中心：線上點餐、會員、iPad 收銀、商家後台與開源單機版的說明，以及隱私權政策與服務條款。',
   og_image_url: '/og-image.png' as string | null,
   // Production URL used for canonical links, sitemap and robots.txt.
   // Set this to your real domain (e.g. 'https://support.oupos.app') so that

@@ -1,23 +1,48 @@
-
-import { bn, h2, p, callout, codeGroup, step, numbered, inlineLink, bullet} from '../../blocks';
-
+/** App 與點餐網站的審查、說明可能連到 /article/delete-account，網址不可改。 */
 export const deleteAccountArticle = {
   id: 'delete-account',
   title: '刪除帳號',
   slug: 'delete-account',
-  excerpt: '如何在OUPOS中刪除帳號?',
+  excerpt: '如何刪除 OUPOS 線上點餐帳號、店家帳號，以及開源單機版 iPad 上的帳號與資料。',
   category_id: 'guides',
   is_published: true,
-  display_order: 2,
-  sidebar_title: null,
-  icon: null,
+  display_order: 3,
+  sidebar_title: null as string | null,
+  icon: null as string | null,
   created_at: '2026-11-16T19:30:00Z',
-  updated_at: '2026-11-16T19:30:00Z',
-  content: bn([
-    h2('如何刪除帳號（包括所有資料）'),
-    numbered('點擊右上角顯示使用者名稱的位置'),
-    numbered('依照指示完成刪除帳號的流程'),
-    
-    callout('info', ["刪除帳號後，所有資料將無法復原，請務必確認是否要刪除帳號。"]),
-  ]),
+  updated_at: '2026-12-26T12:00:00Z',
+  content: `
+<h2>線上點餐帳號（顧客）</h2>
+<ol>
+  <li>登入 <a href="https://order.oupos.app">order.oupos.app</a> 或 OUPOS 點餐 App。</li>
+  <li>到「會員中心」的「我的資料」。</li>
+  <li>在頁面下方選擇「刪除帳號」，依畫面確認。</li>
+</ol>
+<p><strong>送出後，帳號立刻鎖定，所有裝置都會登出。資料會在 7 天後刪除，刪除後無法復原。</strong></p>
+<ul>
+  <li>你在各店家的點數與優惠券會一併失去。</li>
+  <li>如果有未完成的訂單，刪除可能會延後。</li>
+  <li>想在 7 天內取消，請用通知中的客服代碼<a href="mailto:support@oupos.app">聯絡我們</a>。</li>
+  <li>訂單、付款與退款紀錄會依法保存，但不再連結到你的 Email、手機與姓名。</li>
+</ul>
+<p>無法登入時，請寄信到 <a href="mailto:support@oupos.app">support@oupos.app</a>。我們會先確認你的身分。</p>
+<h3>只想退出一家店</h3>
+<p>不用刪除帳號。到「會員中心」的「加入的商家」，選擇店家後按「撤回同意」。</p>
+
+<h2>雲端版店家帳號</h2>
+<ul>
+  <li><strong>店員與店長：</strong>請負責人或管理員停用。</li>
+  <li><strong>整個店家：</strong>請負責人寄信到 <a href="mailto:support@oupos.app">support@oupos.app</a>。終止前，請先完成訂單與退款，並提出需要匯出的資料。</li>
+</ul>
+
+<h2>開源單機版</h2>
+<ul>
+  <li><strong>員工帳號：</strong>管理員到「設定」的「員工帳號」刪除。</li>
+  <li><strong>營業資料：</strong>需要保留時，先到「設定」的「備份還原」匯出，再刪除 App。</li>
+  <li><strong>管理員帳號：</strong>目前沒有單獨刪除的功能。刪除 App 後，帳號資料可能仍保留在 iPadOS 鑰匙圈。需要協助時，請<a href="mailto:support@oupos.app">聯絡我們</a>。</li>
+</ul>
+<p>資料只存在你的 iPad，我們無法從遠端刪除或救回。</p>
+
+<p>各類資料的保存期間，請見<a href="/article/privacy">隱私權政策</a>。</p>
+  `.trim(),
 };

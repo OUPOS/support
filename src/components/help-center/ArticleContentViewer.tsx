@@ -902,6 +902,14 @@ export function ArticleContentViewer({
         .bn-viewer code { font-family: ${mono} !important; background: hsl(var(--muted)); border: 1px solid hsl(var(--border)); padding: 0.125rem 0.375rem; border-radius: 0.25rem; font-size: 0.75em; }
         .bn-viewer pre code { background: none !important; border: none !important; padding: 0 !important; font-size: inherit !important; }
         
+        /* Phones: BlockNote gives every column at least 120px, which cut off the last one */
+        @media (max-width: 640px) {
+          .bn-viewer table, .bn-viewer table colgroup col, .bn-viewer table th, .bn-viewer table td { min-width: 0 !important; }
+          .bn-viewer table { width: 100% !important; table-layout: fixed !important; }
+          .bn-viewer table colgroup col { width: auto !important; }
+          .bn-viewer table th, .bn-viewer table td { padding: 0.5rem !important; overflow-wrap: anywhere; }
+        }
+
         /* Table styles - BlockNote renders tables with tbody only, no thead/th */
         .bn-viewer table,
         .bn-viewer [data-content-type="table"] table,

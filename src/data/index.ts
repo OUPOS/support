@@ -27,10 +27,12 @@ export const categories = [
 // ─── Articles: Getting Started ────────────────────────────────────────────────
 import { welcomeArticle } from './articles/getting-started/welcome';
 import { installationArticle } from './articles/getting-started/installation';
+import { cloudQuickStartArticle } from './articles/getting-started/cloud-quick-start';
 import { quickStartArticle } from './articles/getting-started/quick-start';
 
 
 // ─── Articles: Guides ─────────────────────────────────────────────────────────
+import { onlineOrderingArticle } from './articles/guides/onlineOrdering';
 import { MenuAndInventoryArticle } from './articles/guides/MenuAndInventory';
 import { deleteAccountArticle } from './articles/guides/deleteAccount';
 
@@ -44,12 +46,14 @@ import { buildingDocsWithBlocksArticle } from './articles/blog/building-docs-wit
 export const articles = [
   // Getting Started
   welcomeArticle,
+  cloudQuickStartArticle,
   installationArticle,
   quickStartArticle,
   // Privacy and Terms
   privacyArticle,
   termsArticle,
   // Guides
+  onlineOrderingArticle,
   MenuAndInventoryArticle,
   deleteAccountArticle,
   // Blog
