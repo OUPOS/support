@@ -47,6 +47,7 @@ export const privacyArticle = {
 <tr><td>生日</td><td>你選填的生日月日</td><td>在你加入的店家提供生日優惠；店家看不到你的生日</td></tr>
 <tr><td>點餐</td><td>分店、桌位、餐點、選項、備註、金額、取餐時間、訂單狀態</td><td>處理訂單、客服與帳務</td></tr>
 <tr><td>外送</td><td>收件人、送餐地址、地址備註、手機號碼、運費、出發與送達時間</td><td>計算能否外送與運費、送餐、聯絡你</td></tr>
+<tr><td>裝置位置與地圖圖釘</td><td>你允許定位時的位置；你在地圖上選的位置</td><td>依距離排序店家、計算運費、讓店家找到送餐位置</td></tr>
 <tr><td>LINE Pay 付款</td><td>付款與退款的金額、狀態與交易編號</td><td>收款、退款、對帳</td></tr>
 <tr><td>點數、優惠券與會員條碼</td><td>點數異動、優惠券領取與使用紀錄、條碼使用紀錄</td><td>提供會員優惠、把店內消費記到你的帳號</td></tr>
 <tr><td>線上訂單未取餐</td><td>商家標記未取餐的訂單與時間；由已驗證的手機號碼與 Email 算出的比對碼（以我們保管的金鑰計算，不含號碼或 Email 本身）</td><td>判斷是否暫停線上點餐，防止濫用</td></tr>
@@ -54,6 +55,7 @@ export const privacyArticle = {
 </tbody></table>
 <ul>
 <li><strong>未登入的桌邊點餐</strong>：不要求姓名、電話或帳號，只處理餐點、桌位、備註、付款狀態與必要的連線資訊。</li>
+<li><strong>依距離排序</strong>：只在你允許定位時使用。位置先簡化到約 100 公尺再傳送，只用於當次排序，我們不儲存，也不提供給店家。</li>
 <li><strong>我們不會取得</strong>：信用卡號碼、LINE Pay 密碼、Google／Apple／LINE 的密碼，以及指紋或臉部資料。</li>
 <li><strong>Google 或 LINE 的大頭貼</strong>：在 iPhone App 登入時，照片只存在那支 iPhone，不會存到我們的伺服器。登出後刪除。</li>
 <li><strong>LINE 提供的 Email</strong>：只顯示給你自己看，不會用來寄送安全通知。</li>
@@ -65,7 +67,7 @@ export const privacyArticle = {
 <h2>四、顧客：店家看得到什麼</h2>
 <ul>
 <li><strong>訂單</strong>：接單的店家會看到訂單內容與備註。會員的線上訂單，也會讓店家知道是哪位會員。</li>
-<li><strong>外送</strong>：該筆訂單的店家會看到收件人、手機號碼、送餐地址與地址備註。</li>
+<li><strong>外送</strong>：該筆訂單的店家會看到收件人、手機號碼、送餐地址與地址備註。你在地圖上選了送餐位置時，該筆訂單的店家會看到那個位置。</li>
 <li><strong>你加入的店家</strong>：可以看到你的姓名與手機號碼，以及你在該店的點數、優惠券與消費。你在會員中心更改姓名後，這些店家會看到新的姓名。</li>
 <li><strong>只有你看得到</strong>：最愛店家、常用地址，以及你在其他店家的訂單。你用常用地址點外送時，該筆訂單的店家才會收到那個地址。</li>
 </ul>
@@ -128,7 +130,7 @@ export const privacyArticle = {
 <tr><td>主機供應商</td><td>存放系統、資料庫與圖片</td><td>本政策所列的雲端資料</td></tr>
 <tr><td>Brevo</td><td>寄送 Email 與簡訊</td><td>Email、手機號碼、訊息內容</td></tr>
 <tr><td>LINE Pay</td><td>線上付款與退款</td><td>訂單編號、金額與交易資料</td></tr>
-<tr><td>Google 地圖</td><td>查詢外送地址與行車距離</td><td>送餐地址與店家出發地址，不含你的姓名、手機或帳號</td></tr>
+<tr><td>Google 地圖</td><td>顯示地圖、查詢地址與行車距離</td><td>送餐地址、地圖上選的位置與店家出發位置，不含你的姓名、手機或帳號。顯示地圖時，你的裝置會直接連線到 Google，Google 會取得 IP 位址與裝置資訊</td></tr>
 <tr><td>Google、Apple、LINE</td><td>你選擇用它們登入時確認身分</td><td>登入所需的資料</td></tr>
 <tr><td>Apple</td><td>iPad 推播、確認 App 與裝置</td><td>推播代碼、裝置驗證資料、通知文字</td></tr>
 <tr><td>Have I Been Pwned</td><td>檢查新密碼是否出現在已知的外洩清單</td><td>密碼雜湊值的前 5 碼，無法還原密碼，也不含你的身分</td></tr>
@@ -144,6 +146,8 @@ export const privacyArticle = {
 <table><thead><tr><th>資料</th><th>保存期間</th></tr></thead><tbody>
 <tr><td>顧客帳號、登入方式、手機號碼、姓名與會員資料</td><td>到你刪除帳號為止</td></tr>
 <tr><td>常用地址、最愛店家</td><td>到你移除或刪除帳號為止</td></tr>
+<tr><td>常用地址的地圖位置</td><td>到你移除或刪除帳號為止</td></tr>
+<tr><td>外送訂單的地圖位置</td><td>和送餐地址相同</td></tr>
 <tr><td>購物車</td><td>最後一次更新後 24 小時</td></tr>
 <tr><td>外送的收件人、手機、地址與備註</td><td>送達後 30 天；沒有標示送達的最久 60 天。查詢運費用的地址最久 3 天</td></tr>
 <tr><td>訂單、付款與退款紀錄</td><td>依稅務、會計等法令要求的期間。刪除帳號後，不再連結到你的 Email、手機與姓名（未取餐標記的比對碼除外，見下列），你寫的備註也會清除</td></tr>
