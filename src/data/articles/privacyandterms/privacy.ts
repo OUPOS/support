@@ -41,6 +41,7 @@ export const privacyArticle = {
 <h2>三、顧客：我們蒐集的資料與用途</h2>
 <table><thead><tr><th>情況</th><th>資料</th><th>用途</th></tr></thead><tbody>
 <tr><td>註冊與登入</td><td>Email、密碼（只保存無法還原的雜湊值）、passkey 公開金鑰；使用 Google、Apple 或 LINE 登入時，該服務提供的帳號識別碼與 Email</td><td>建立帳號、確認身分</td></tr>
+<tr><td>由 OUPOS 協助建立帳號</td><td>Email、手機號碼、你同意建立帳號的紀錄</td><td>依你的同意代為建立帳號</td></tr>
 <tr><td>驗證手機</td><td>手機號碼、簡訊驗證碼</td><td>確認號碼屬於你、加入店家、通知重要的帳號異動</td></tr>
 <tr><td>客服核對身分</td><td>已驗證手機號碼的末三碼，另外保存</td><td>讓獲授權的平台人員核對帳號，不必看到完整號碼</td></tr>
 <tr><td>會員中心</td><td>你選填的姓名、常用地址、最愛店家</td><td>方便點餐與管理自己的資料</td></tr>
@@ -153,6 +154,7 @@ export const privacyArticle = {
 <tr><td>手機的推播位址</td><td>登出後不再使用，最後一次開啟 App 滿 60 天後刪除；刪除帳號時立即刪除</td></tr>
 <tr><td>送出的推播通知紀錄</td><td>30 天；已提醒過哪張優惠券的紀錄 60 天；是否已提醒過點數到期，保存到會員資料刪除後一天內</td></tr>
 <tr><td>手機末三碼</td><td>到你更換手機號碼或刪除帳號為止</td></tr>
+<tr><td>OUPOS 協助建立、但尚未啟用的帳號</td><td>90 天</td></tr>
 <tr><td>常用地址、最愛店家</td><td>到你移除或刪除帳號為止</td></tr>
 <tr><td>常用地址的地圖位置</td><td>到你移除或刪除帳號為止</td></tr>
 <tr><td>外送訂單的地圖位置</td><td>和送餐地址相同</td></tr>
