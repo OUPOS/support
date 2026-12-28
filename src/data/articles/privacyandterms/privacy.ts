@@ -13,9 +13,9 @@ export const privacyArticle = {
   sidebar_title: null as string | null,
   icon: 'hugeicons:shield-check-01' as string | null,
   created_at: '2026-11-16T19:30:00Z',
-  updated_at: '2026-12-27T12:00:00Z',
+  updated_at: '2026-12-28T00:00:00Z',
   content: `
-<p><strong>最後更新：2026 年 12 月 27 日</strong></p>
+<p><strong>最後更新：2026 年 12 月 28 日</strong></p>
 <p>OUPOS（以下稱「我們」）重視你的個人資料。本政策依《個人資料保護法》，說明我們蒐集哪些資料、如何使用、提供給誰、保存多久，以及你有哪些權利。</p>
 <blockquote><p><strong>重點</strong></p>
 <p>我們不販售個人資料，不投放廣告，也不使用廣告追蹤。</p>
@@ -177,7 +177,7 @@ export const privacyArticle = {
 <p>你可以要求查詢或閱覽、取得複製本、補充或更正、停止蒐集、處理或利用，以及刪除你的個人資料。</p>
 <ul>
 <li><strong>更正資料、管理登入方式</strong>：到會員中心的「我的資料」。</li>
-<li><strong>刪除顧客帳號</strong>：到「我的資料」最下方。送出後帳號立刻鎖定，7 天後刪除，刪除後無法復原。詳見<a href="/article/delete-account">刪除帳號</a>。</li>
+<li><strong>刪除顧客帳號</strong>：到「我的資料」最下方。送出後帳號立刻鎖定，7 天後刪除，刪除後無法復原。帳號沒有已驗證的手機或 Email 也可以刪除，但我們無法通知你，取消時要用的客服代碼只會在送出後的畫面顯示一次。詳見<a href="/article/delete-account">刪除帳號</a>。</li>
 <li><strong>取得複製本與其他要求</strong>：寄信到 <a href="mailto:support@oupos.app">support@oupos.app</a>。</li>
 <li><strong>店員與店內會員資料</strong>：請先聯絡該店家，我們會協助處理。</li>
 </ul>
