@@ -28,7 +28,7 @@ export const deleteAccountArticle = {
 </ul>
 <p>無法登入時，請寄信到 <a href="mailto:support@oupos.app">support@oupos.app</a>。我們會先確認你的身分。</p>
 <h3>只想退出一家店</h3>
-<p>不用刪除帳號。到「會員中心」的「加入的商家」，選擇店家後按「撤回同意」。</p>
+<p>不用刪除帳號。到「會員中心」的「加入的商家」，選擇店家後按「退出這家店」。</p>
 
 <h2>雲端版店家帳號</h2>
 <ul>
