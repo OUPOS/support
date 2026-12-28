@@ -10,7 +10,7 @@ export const deleteAccountArticle = {
   sidebar_title: null as string | null,
   icon: null as string | null,
   created_at: '2026-11-16T19:30:00Z',
-  updated_at: '2026-12-26T12:00:00Z',
+  updated_at: '2026-12-28T00:00:00Z',
   content: `
 <h2>線上點餐帳號（顧客）</h2>
 <ol>
@@ -23,6 +23,7 @@ export const deleteAccountArticle = {
   <li>你在各店家的點數與優惠券會一併失去。</li>
   <li>如果有未完成的訂單，刪除可能會延後。</li>
   <li>想在 7 天內取消，請用通知中的客服代碼<a href="mailto:support@oupos.app">聯絡我們</a>。</li>
+  <li>帳號沒有已驗證的手機或 Email 時，我們無法通知你。客服代碼只會在送出後的畫面顯示一次，請截圖或抄下來。</li>
   <li>訂單、付款與退款紀錄會依法保存，但不再連結到你的 Email、手機與姓名。</li>
 </ul>
 <p>無法登入時，請寄信到 <a href="mailto:support@oupos.app">support@oupos.app</a>。我們會先確認你的身分。</p>
