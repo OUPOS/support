@@ -9,7 +9,7 @@ export const onlineOrderingArticle = {
   sidebar_title: null as string | null,
   icon: 'hugeicons:shopping-cart-01' as string | null,
   created_at: '2026-12-26T12:00:00Z',
-  updated_at: '2026-12-26T12:00:00Z',
+  updated_at: '2026-12-28T11:03:00Z',
   content: `
 <h2>桌邊掃碼點餐</h2>
 <ol>
@@ -36,7 +36,7 @@ export const onlineOrderingArticle = {
 <h3>已經付款，畫面還在「確認中」</h3>
 <p>請不要重複付款。稍後重新打開訂單頁；仍未更新時，請聯絡店家或我們。</p>
 <h3>可以取消訂單嗎？</h3>
-<p>等待付款的訂單可以在訂單頁取消。已送出的現場付款訂單，或店家已接的訂單，請直接聯絡店家。</p>
+<p>等待付款的訂單可以在訂單頁取消。有指定取餐或送達時間的訂單，在店家接單前，訂單頁有「取消訂單」按鈕時，也可以取消；已用 LINE Pay 付款的會全額退款。選「盡快」的訂單，或店家已接的訂單，請直接聯絡店家。</p>
 <h3>餐點有問題</h3>
 <p>請先聯絡店家。無法解決時，請把店名與訂單編號寄到 <a href="mailto:support@oupos.app">support@oupos.app</a>。</p>
 <h3>Google、Apple 或 LINE 登入後，看不到以前的訂單</h3>
