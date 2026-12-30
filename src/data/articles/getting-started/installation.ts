@@ -4,7 +4,7 @@ export const installationArticle = {
   slug: 'installation',
   excerpt: '從 GitHub 取得 OUPOS 開源單機版，用 Xcode 安裝到 iPad。App Store 目前尚未上架。',
   category_id: 'getting-started',
-  is_published: true,
+  is_published: false,
   display_order: 3,
   sidebar_title: null as string | null,
   icon: 'hugeicons:download-04' as string | null,

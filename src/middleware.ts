@@ -1,6 +1,11 @@
 import { defineMiddleware } from 'astro:middleware';
 
+/** The free edition is taken down for now (owner, 2026-12-30). oupos.app and old links still lead to these. */
+const TAKEN_DOWN = /^\/article\/(installation|quick-start)\/?$/;
+
 export const onRequest = defineMiddleware(async (context, next) => {
+  if (TAKEN_DOWN.test(context.url.pathname)) return context.redirect('/article/welcome', 302);
+
   const response = await next();
   const { pathname } = context.url;
 

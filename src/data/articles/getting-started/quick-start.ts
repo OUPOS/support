@@ -6,7 +6,7 @@ export const quickStartArticle = {
   slug: 'quick-start',
   excerpt: 'OUPOS 開源單機版的第一次設定：管理員、菜單、員工、付款方式、桌號與出單機。',
   category_id: 'getting-started',
-  is_published: true,
+  is_published: false,
   display_order: 4,
   sidebar_title: null as string | null,
   icon: 'hugeicons:rocket-01' as string | null,

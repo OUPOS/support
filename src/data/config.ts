@@ -26,17 +26,16 @@ export const helpCenterConfig = {
   // Header
   header_links: [
     { label: '首頁', url: '/' },
-    { label: 'GitHub', url: 'https://github.com/OUPOS/OUPOS-pos' },
     { label: '官方網站', url: 'https://oupos.app' },
   ],
-  show_primary_button: true,
+  show_primary_button: false,
   primary_button_label: '取得免費版',
   primary_button_url: '/article/installation',
 
   // SEO
   meta_title: '技術支援中心｜OUPOS',
   meta_description:
-    'OUPOS 官方技術支援中心：線上點餐、會員、iPad 收銀、商家後台與開源單機版的說明，以及隱私權政策與服務條款。',
+    'OUPOS 官方技術支援中心：線上點餐、會員、iPad 收銀、商家後台與商家 App 的說明，以及隱私權政策與服務條款。',
   og_image_url: '/og-image.png' as string | null,
   // Production URL used for canonical links, sitemap and robots.txt.
   // Set this to your real domain (e.g. 'https://support.oupos.app') so that
@@ -45,7 +44,7 @@ export const helpCenterConfig = {
   // <html lang> / og:locale
   locale: 'zh-Hant-TW',
   // Official profiles for Organization structured data
-  same_as: ['https://oupos.app', 'https://github.com/OUPOS/OUPOS-pos'] as string[],
+  same_as: ['https://oupos.app'] as string[],
 
   // Misc
   sub_path: null as string | null,

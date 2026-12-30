@@ -490,7 +490,7 @@ export function HelpCenterSidebar({
               {headerLinks.map((link: any, index: number) => {
                 // Use different icons for each link position
                 const defaultIcons = [
-                  'hugeicons:github',
+                  'hugeicons:home-01',
                   'hugeicons:clock-03',
                   'hugeicons:checkmark-circle-02'
                 ];
