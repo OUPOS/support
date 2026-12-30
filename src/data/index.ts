@@ -33,6 +33,9 @@ import { quickStartArticle } from './articles/getting-started/quick-start';
 
 // ─── Articles: Guides ─────────────────────────────────────────────────────────
 import { onlineOrderingArticle } from './articles/guides/onlineOrdering';
+import { dailyOperationsArticle } from './articles/guides/dailyOperations';
+import { merchantAppArticle } from './articles/guides/merchantApp';
+import { couponsAndPointsArticle } from './articles/guides/couponsAndPoints';
 import { MenuAndInventoryArticle } from './articles/guides/MenuAndInventory';
 import { deleteAccountArticle } from './articles/guides/deleteAccount';
 
@@ -54,6 +57,9 @@ export const articles = [
   termsArticle,
   // Guides
   onlineOrderingArticle,
+  dailyOperationsArticle,
+  merchantAppArticle,
+  couponsAndPointsArticle,
   MenuAndInventoryArticle,
   deleteAccountArticle,
   // Blog

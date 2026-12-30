@@ -6,11 +6,11 @@ export const deleteAccountArticle = {
   excerpt: '如何刪除 OUPOS 線上點餐帳號、店家帳號，以及開源單機版 iPad 上的帳號與資料。',
   category_id: 'guides',
   is_published: true,
-  display_order: 3,
+  display_order: 6,
   sidebar_title: null as string | null,
   icon: null as string | null,
   created_at: '2026-11-16T19:30:00Z',
-  updated_at: '2026-12-28T00:00:00Z',
+  updated_at: '2026-12-30T12:00:00Z',
   content: `
 <h2>線上點餐帳號（顧客）</h2>
 <ol>
@@ -32,7 +32,8 @@ export const deleteAccountArticle = {
 
 <h2>雲端版店家帳號</h2>
 <ul>
-  <li><strong>店員與店長：</strong>請負責人或管理員停用。</li>
+  <li><strong>店長，或使用商家 App 的店員：</strong>請負責人到商家後台的「店長與店員」取消。取消後，這個人不能再登入。</li>
+  <li><strong>iPad 收銀的店員：</strong>請管理員到 iPad 的「收銀密碼」停用。</li>
   <li><strong>整個店家：</strong>請負責人寄信到 <a href="mailto:support@oupos.app">support@oupos.app</a>。終止前，請先完成訂單與退款，並提出需要匯出的資料。</li>
 </ul>
 
