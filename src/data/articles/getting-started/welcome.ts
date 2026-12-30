@@ -25,7 +25,7 @@ export const welcomeArticle = {
   <li><strong>商家 App：</strong>在 iPhone 上看訂單與報表、掃碼取餐，詳見<a href="/article/merchant-app">商家 App</a>。</li>
   <li><strong>線上點餐：</strong>顧客使用 <a href="https://order.oupos.app">order.oupos.app</a> 點外帶與外送。</li>
 </ul>
-<p>可以使用的功能依方案而定，請見<a href="https://oupos.app/pricing">官網報價</a>。OUPOS 需要網路，資料存放在 OUPOS 雲端，並由 OUPOS 備份。</p>
+<p>所有功能都包含在 Premium 方案，費用請見<a href="https://oupos.app/pricing">官網</a>。OUPOS 需要網路，資料存放在 OUPOS 雲端，並由 OUPOS 備份。</p>
 
 <h2>與我們聯絡</h2>
 <ul>
