@@ -36,7 +36,7 @@ export const helpCenterConfig = {
   meta_title: '技術支援中心｜OUPOS',
   meta_description:
     'OUPOS 官方技術支援中心：線上點餐、會員、iPad 收銀、商家後台與商家 App 的說明，以及隱私權政策與服務條款。',
-  og_image_url: '/og-image.png' as string | null,
+  og_image_url: '/og-image.png?v=20261230' as string | null,
   // Production URL used for canonical links, sitemap and robots.txt.
   // Set this to your real domain (e.g. 'https://support.oupos.app') so that
   // preview hosts like *.workers.dev are never treated as canonical.

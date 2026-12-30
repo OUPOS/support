@@ -213,8 +213,8 @@ export function prepareArticle<T extends { content?: string; excerpt?: string | 
   const html = blocks ? blocksToHtml(blocks) : String(article.content ?? '').replace(/<script[\s\S]*?<\/script>/gi, '');
   const bodyText = blocks ? blocksToText(blocks) : htmlToText(article.content);
   const excerpt = (article.excerpt || '').trim();
-  // Combine excerpt (often a short question) with body text for a fuller description
-  const description = truncate([excerpt, bodyText].filter(Boolean).join(' ') || article.title);
+  // The excerpt is written as the description; the body stands in only when there is none
+  const description = truncate(excerpt || bodyText || article.title);
   const safeArticle = blocks ? { ...article, content: '' } : article;
   return { blocks, html, description, safeArticle };
 }
