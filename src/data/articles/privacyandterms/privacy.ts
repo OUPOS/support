@@ -13,9 +13,9 @@ export const privacyArticle = {
   sidebar_title: null as string | null,
   icon: 'hugeicons:shield-check-01' as string | null,
   created_at: '2026-11-16T19:30:00Z',
-  updated_at: '2026-12-28T00:00:00Z',
+  updated_at: '2026-12-30T00:00:00Z',
   content: `
-<p><strong>最後更新：2026 年 12 月 28 日</strong></p>
+<p><strong>最後更新：2026 年 12 月 30 日</strong></p>
 <p><strong>本次更新：</strong>會員在店家結帳，或店家掃描會員條碼時，會自動成為該店會員，不再另外詢問。你可以到會員中心的「加入的商家」停止。</p>
 <p>OUPOS（以下稱「我們」）重視你的個人資料。本政策依《個人資料保護法》，說明我們蒐集哪些資料、如何使用、提供給誰、保存多久，以及你有哪些權利。</p>
 <blockquote><p><strong>重點</strong></p>
@@ -52,6 +52,7 @@ export const privacyArticle = {
 <tr><td>外送</td><td>收件人、送餐地址、地址備註、手機號碼、運費、出發與送達時間</td><td>計算能否外送與運費、送餐、聯絡你</td></tr>
 <tr><td>在 iPhone App 允許通知</td><td>這支手機的推播位址、你的通知開關、通知的種類與時間</td><td>通知你可取餐、已取餐、訂單取消，以及點數或優惠券快到期</td></tr>
 <tr><td>在 iPhone App 點外送</td><td>訂單即時動態的更新位址</td><td>在鎖定畫面顯示訂單進度</td></tr>
+<tr><td>在 Android 或電腦的網頁按「通知我」，或使用 App Clip 點餐</td><td>這個瀏覽器或手機的推播位址、通知的種類與時間</td><td>通知你可取餐、已取餐、外送出發與送達、訂單取消</td></tr>
 <tr><td>裝置位置與地圖圖釘</td><td>你允許定位時的位置；你在地圖上選的位置</td><td>依距離排序店家、計算運費、讓店家找到送餐位置</td></tr>
 <tr><td>LINE Pay 付款</td><td>付款與退款的金額、狀態與交易編號</td><td>收款、退款、對帳</td></tr>
 <tr><td>點數、優惠券與會員條碼</td><td>點數異動、優惠券領取與使用紀錄、條碼使用紀錄</td><td>提供會員優惠、把店內消費記到你的帳號</td></tr>
@@ -144,6 +145,7 @@ export const privacyArticle = {
 <tr><td>Google、Apple、LINE</td><td>你選擇用它們登入時確認身分</td><td>登入所需的資料</td></tr>
 <tr><td>Apple 推播服務</td><td>你在 iPhone App 允許通知時，把通知送到你的手機</td><td>這支手機的推播位址、店家名稱、通知的種類，以及店家與訂單的系統代號；不含餐點、金額、點數、姓名或手機號碼</td></tr>
 <tr><td>Apple 推播服務</td><td>更新訂單即時動態</td><td>更新位址、訂單進度（例如製作中、外送中、已送達）與時間；不含店名、地址、餐點、金額、姓名或手機號碼</td></tr>
+<tr><td>Apple、Google、Mozilla、Microsoft 的推播服務</td><td>把通知送到你的瀏覽器或手機</td><td>推播位址；給瀏覽器的內容已加密，App Clip 的內容是店家名稱、通知的種類和訂單的系統代號；都不含餐點、金額、姓名或手機號碼</td></tr>
 <tr><td>Apple</td><td>iPad 推播、確認 App 與裝置</td><td>推播代碼、裝置驗證資料、通知文字</td></tr>
 <tr><td>Have I Been Pwned</td><td>檢查新密碼是否出現在已知的外洩清單</td><td>密碼雜湊值的前 5 碼，無法還原密碼，也不含你的身分</td></tr>
 </tbody></table>
@@ -159,6 +161,7 @@ export const privacyArticle = {
 <tr><td>顧客帳號、登入方式、手機號碼、姓名與會員資料</td><td>到你刪除帳號為止</td></tr>
 <tr><td>手機的推播位址</td><td>登出後不再使用，最後一次開啟 App 滿 60 天後刪除；刪除帳號時立即刪除</td></tr>
 <tr><td>訂單即時動態的更新位址</td><td>訂單結束後刪除，最久約一天半；刪除帳號時立即刪除</td></tr>
+<tr><td>這張訂單的推播位址</td><td>登記或取餐時間（取較晚者）後 24 小時刪除；刪除帳號時立即刪除</td></tr>
 <tr><td>送出的推播通知紀錄</td><td>30 天；已提醒過哪張優惠券的紀錄 60 天；是否已提醒過點數到期，保存到會員資料刪除後一天內</td></tr>
 <tr><td>手機末三碼</td><td>到你更換手機號碼或刪除帳號為止</td></tr>
 <tr><td>OUPOS 協助建立、但尚未啟用的帳號</td><td>90 天</td></tr>
