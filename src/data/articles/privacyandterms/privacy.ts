@@ -13,9 +13,9 @@ export const privacyArticle = {
   sidebar_title: null as string | null,
   icon: 'hugeicons:shield-check-01' as string | null,
   created_at: '2026-11-16T19:30:00Z',
-  updated_at: '2026-12-30T00:00:00Z',
+  updated_at: '2026-12-31T00:00:00Z',
   content: `
-<p><strong>最後更新：2026 年 12 月 30 日</strong></p>
+<p><strong>最後更新：2026 年 12 月 31 日</strong></p>
 <p><strong>本次更新：</strong>會員在店家結帳，或店家掃描會員條碼時，會自動成為該店會員，不再另外詢問。你可以到會員中心的「加入的商家」停止。</p>
 <p>OUPOS（以下稱「我們」）重視你的個人資料。本政策依《個人資料保護法》，說明我們蒐集哪些資料、如何使用、提供給誰、保存多久，以及你有哪些權利。</p>
 <blockquote><p><strong>重點</strong></p>
@@ -140,6 +140,7 @@ export const privacyArticle = {
 <tr><td>Cloudflare</td><td>網站傳輸、防護與真人驗證</td><td>IP 位址、瀏覽器與連線資訊</td></tr>
 <tr><td>主機供應商</td><td>存放系統、資料庫與圖片</td><td>本政策所列的雲端資料</td></tr>
 <tr><td>Brevo</td><td>寄送 Email 與簡訊</td><td>Email、手機號碼、訊息內容</td></tr>
+<tr><td>三竹資訊</td><td>從店家的註冊連結註冊時，由該店家的帳號寄送驗證碼</td><td>手機號碼、訊息內容（該店家也看得到）</td></tr>
 <tr><td>LINE Pay</td><td>線上付款與退款</td><td>訂單編號、金額與交易資料</td></tr>
 <tr><td>Google 地圖</td><td>顯示地圖、查詢地址與行車距離</td><td>送餐地址、地圖上選的位置與店家出發位置，不含你的姓名、手機或帳號。顯示地圖時，你的裝置會直接連線到 Google，Google 會取得 IP 位址與裝置資訊</td></tr>
 <tr><td>Google、Apple、LINE</td><td>你選擇用它們登入時確認身分</td><td>登入所需的資料</td></tr>
